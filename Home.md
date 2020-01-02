@@ -1,1 +1,1 @@
-Welcome to the DeadEssentials wiki!
+This wiki is under development.
